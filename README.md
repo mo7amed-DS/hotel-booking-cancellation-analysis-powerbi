@@ -11,8 +11,7 @@ The objective of this project is to build an end-to-end Business Intelligence so
 
 ---
 
-## 📊 Executive Dashboard Preview
-![Hotel Booking & Cancellation Dashboard](images/dashboard_overview.png)
+
 
 ### Key Performance Indicators (KPIs)
 | Metric | Value | Business Context |
