@@ -77,4 +77,24 @@ SWITCH(
     fact_table[lead_time] <= 90, "3. 61-90 Days",
     fact_table[lead_time] > 90,  "4. Over 90 Days",
     "Unknown"
-)```
+)
+```
+🔍 Key Business Insights
+City Hotel Drives the Cancellation Crisis: City Hotels record a 41.73% cancellation rate—nearly 14 percentage points higher than Resort Hotels (27.76%), reflecting higher volatility among urban and transient travelers.
+
+Strong Positive Correlation Between Lead Time and Cancellations: Cancellation risk escalates sharply with booking horizon—from 18.56% (0–30 Days, 39K bookings) to 36.38% (31–60 Days), 39.47% (61–90 Days), and peaking at 50.65% for bookings made Over 90 Days in advance (which also represent the largest volume at 51K bookings).
+
+Cancellation Rate vs. Financial Exposure by Segment:
+
+Online TA is the single largest source of financial leakage at €10.23M (61.1% of total lost revenue across 56,477 bookings with a 36.72% cancellation rate).
+
+Groups exhibit the highest cancellation rate at 61.06% (12,097 canceled out of 19,811 bookings), resulting in €2.80M in lost revenue.
+
+Direct Bookings represent the healthiest commercial channel: the highest Realized ADR (€113.88) combined with the lowest cancellation rate (15.34%).
+
+🎯 Actionable Recommendations
+Introduce Deposit Policies for >90-Day Bookings: Mandate a partial non-refundable deposit or tiered prepayment policy for reservations booked more than 90 days ahead to deter speculative "placeholder" bookings (50.65% cancellation rate).
+
+Restructure Group Allotment Contracts: Implement strict 30-day cut-off dates and release penalties for Tour Operators and Group bookings (61.06% cancellation rate) so unused room blocks return to inventory early enough to be resold.
+
+Shift Online TA Demand to Direct Channels: Rather than offering deeper discounts on Online TA platforms (which already charge high commissions and drive €10.23M in lost revenue), run in-house loyalty campaigns targeting Online TA guests during their stay with exclusive direct-booking perks for future visits.
