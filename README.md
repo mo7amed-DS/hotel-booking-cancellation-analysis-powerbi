@@ -40,7 +40,6 @@ Normalized the flat file into a clean **Star Schema** with strict single-directi
 * **Dimension Tables:** `Dim_Calendar` (built dynamically via DAX `CALENDARAUTO()` and marked as Date Table), `Dim_Rooms`, `Dim_Channels`, `Dim_Meals`, `Dim_Countries`, `Dim_Agent`, `Dim_Company`.
 * **Role-Playing Dimension:** Linked `Dim_Rooms` to `Fact_Bookings` via an **active relationship** on `Reserved_Room_ID` and an **inactive relationship** on `Assigned_Room_ID` to support room upgrade/downgrade analysis with `USERELATIONSHIP()`.
 
-![Data Model Star Schema](images/data_model_star_schema.png)
 
 ### 3. DAX Measures & Calculated Columns
 All measures were organized inside a dedicated `_Measures` table following Measure Branching best practices:
